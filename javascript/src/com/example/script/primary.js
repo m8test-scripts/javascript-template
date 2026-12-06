@@ -4,7 +4,7 @@ let ToolB = require('com/example/tool/ToolB');
 const toolBInstance = new ToolB();
 // 调用 methodB 方法
 toolBInstance.methodB($logger);
-$composeView.create((slot) => {
+$composeView.setActivityUi((slot) => {
     // 1. 创建一个状态
     let state = slot.remember(() => slot.mutableStateOf(0))
     // 创建一个垂直布局
